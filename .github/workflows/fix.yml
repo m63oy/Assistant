@@ -9,7 +9,7 @@ jobs:
       - uses: actions/checkout@v4
       - run: |
           shopt -s dotglob
-          mv SmartSystemAssist/* .
+          cp -rf SmartSystemAssist/* .
           rm -rf SmartSystemAssist .github/workflows/fix.yml
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
